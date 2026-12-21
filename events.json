@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
     {
       "id": "jeonyujin-yeonggwang-2026",
@@ -121,24 +121,6 @@
         }
       ],
       "checked": "2026-12-12"
-    },
-    {
-      "id": "tv-kbs1-gayomudae-20261221",
-      "singer": "장한별",
-      "title": "가요무대 출연",
-      "kind": "방송",
-      "venue": "KBS1 가요무대",
-      "shows": [
-        {
-          "date": "2026-12-21",
-          "time": "22:00"
-        }
-      ],
-      "note": "12월 7일 녹화한 회차예요. 다른 출연자는 아직 알려지지 않았어요.",
-      "sources": [
-        "https://www.thepublic.kr/news/articleView.html?idxno=331493"
-      ],
-      "checked": "2026-12-18"
     },
     {
       "id": "totalset-merry-trotmas",
