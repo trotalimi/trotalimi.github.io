@@ -1195,6 +1195,126 @@
       },
       "checked": "2026-12-12",
       "ticket": "티켓링크"
+    },
+    {
+      "id": "prog-tvchosun-mistertrot4",
+      "singer": "미스터트롯4",
+      "title": "미스터트롯4 (남자 트로트 오디션)",
+      "kind": "방송",
+      "forAll": true,
+      "venue": "TV조선 미스터트롯4",
+      "shows": [
+        {
+          "date": "2026-12-24",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "22:00"
+        }
+      ],
+      "note": "매주 목요일 밤 10시. 12월 24일은 2회 '현역과 비현역의 한판 승부'예요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "sources": [
+        "https://www.koreaiin.com/news/1005726",
+        "https://www.ksen.co.kr/news/article.html?no=222771",
+        "https://trotbonbang.com/programs/"
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "prog-tvchosun-burningfriday",
+      "singer": "불타는 금요일",
+      "title": "미스&미스터 불타는 금요일 (미스트롯4·미스터트롯3 TOP7 대결)",
+      "kind": "방송",
+      "forAll": true,
+      "venue": "TV조선 미스&미스터 불타는 금요일",
+      "shows": [
+        {
+          "date": "2026-12-25",
+          "time": "22:00"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "22:00"
+        }
+      ],
+      "note": "매주 금요일 밤 10시. 진행은 붐·안성훈이에요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "sources": [
+        "https://www.specialtimes.co.kr/news/articleView.html?idxno=498213",
+        "https://trotbonbang.com/programs/"
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "prog-kbs1-gayomudae",
+      "singer": "가요무대",
+      "title": "가요무대 (정통 가요 무대)",
+      "kind": "방송",
+      "forAll": true,
+      "venue": "KBS1 가요무대",
+      "shows": [
+        {
+          "date": "2026-12-28",
+          "time": "22:00"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "22:00"
+        }
+      ],
+      "note": "매주 월요일 밤 10시. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "sources": [
+        "https://www.thefairnews.co.kr/news/articleView.html?idxno=98209",
+        "https://trotbonbang.com/programs/"
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "prog-sbslife-thetrotshow",
+      "singer": "더트롯쇼",
+      "title": "더트롯쇼 (트로트 신곡 순위 생방송)",
+      "kind": "방송",
+      "forAll": true,
+      "venue": "SBS Life 더트롯쇼",
+      "shows": [
+        {
+          "date": "2026-12-28",
+          "time": "20:00"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "20:00"
+        }
+      ],
+      "note": "매주 월요일 저녁 8시 생방송. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "sources": [
+        "https://www.topstarnews.net/news/articleView.html?idxno=16289557",
+        "https://trotbonbang.com/programs/"
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "prog-kbs1-nationalsinging",
+      "singer": "전국노래자랑",
+      "title": "전국노래자랑",
+      "kind": "방송",
+      "forAll": true,
+      "venue": "KBS1 전국노래자랑",
+      "shows": [
+        {
+          "date": "2026-12-27",
+          "time": "12:10"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "12:10"
+        }
+      ],
+      "note": "매주 일요일 낮 12시 10분. 해마다 12월 마지막 주에는 연말결선 특집을 해요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "sources": [
+        "https://enter.etoday.co.kr/news/view/290372"
+      ],
+      "checked": "2026-12-22"
     }
   ]
 }
