@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "events": [
     {
       "id": "jeonyujin-yeonggwang-2026",
@@ -135,12 +135,13 @@
       "venue": "서울 KBS아레나",
       "shows": [
         {
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "time": "18:00"
         }
       ],
       "ticket": "티켓링크",
-      "note": "출연: 진성·성민·안성훈·삼총사·박군·정다경·오유진·김태연·이수연. 시작 시간은 오후 5시·6시로 보도가 엇갈려요.",
-      "checked": "2026-12-22",
+      "note": "출연: 진성·성민·안성훈·삼총사·박군·정다경·오유진·김태연·이수연. 공연 시간 150분, 만 7세 이상 관람.",
+      "checked": "2026-12-23",
       "searchName": "Merry TROT-mas",
       "prices": [
         {
@@ -157,7 +158,8 @@
         }
       ],
       "sources": [
-        "https://www.topstarnews.net/news/articleView.html?idxno=16276572"
+        "https://www.topstarnews.net/news/articleView.html?idxno=16276572",
+        "https://www.ticketlink.co.kr/help/notice/66388"
       ],
       "ticketUrl": "https://m.ticketlink.co.kr/product/66832"
     },
@@ -221,7 +223,7 @@
         }
       ],
       "ticket": "예스24",
-      "note": "6년 연속 단독 콘서트. 새 EP 에세이 ep.4는 12월 24일 나와요.",
+      "note": "6년 연속 단독 콘서트. 11월 24일에 나온 새 앨범 '에세이 ep.4'의 노래 '산, 삶' 무대도 볼 수 있어요. 회차당 1인 4매까지 예매할 수 있어요.",
       "sale": {
         "opens": [
           {
@@ -230,7 +232,20 @@
           }
         ]
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-23",
+      "prices": [
+        {
+          "seat": "화이트석",
+          "won": 154000
+        },
+        {
+          "seat": "민트석",
+          "won": 143000
+        }
+      ],
+      "sources": [
+        "https://m.news.nate.com/view/20261212n08649"
+      ]
     },
     {
       "id": "parkseojin-mynameis-seoul",
@@ -267,7 +282,7 @@
           "won": 121000
         }
       ],
-      "note": "2027년 전주·대구·대전·부산·인천 공연도 이어져요.",
+      "note": "8세 이상 관람, 공연 시간 120분, 회차당 1인 4매. 2027년 전주·대구·대전·부산·인천 공연도 이어져요.",
       "sale": {
         "opens": [
           {
@@ -276,7 +291,11 @@
           }
         ]
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-23",
+      "ticketUrl": "https://m.ticketlink.co.kr/product/66697",
+      "sources": [
+        "https://www.ticketlink.co.kr/help/notice/66325"
+      ]
     },
     {
       "id": "kimyongbin-donghaeng-daegu",
@@ -309,8 +328,14 @@
           "won": 132000
         }
       ],
-      "checked": "2026-12-22",
-      "ticketUrl": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61224"
+      "checked": "2026-12-23",
+      "ticketUrl": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61224",
+      "status": "매진",
+      "statusNote": "11월 20일 예매가 열리자마자 두 회차 모두 전석 매진됐어요",
+      "sources": [
+        "https://www.newsen.com/news_view.php?uid=202611231530592410",
+        "https://www.ajunews.com/view/20261221091627210"
+      ]
     },
     {
       "id": "songgain-birthday-fanmeeting-2026",
@@ -356,6 +381,62 @@
         "https://sports.khan.co.kr/article/202612101142003"
       ],
       "checked": "2026-12-18"
+    },
+    {
+      "id": "jangyunjeong-themaster-daegu-2026",
+      "singer": "장윤정",
+      "title": "라이브 콘서트 'THE MASTER' 대구",
+      "kind": "콘서트",
+      "venue": "대구 호텔 인터불고 컨벤션홀",
+      "shows": [
+        {
+          "date": "2026-12-27",
+          "time": "14:00,18:00"
+        }
+      ],
+      "ticket": "예스24",
+      "prices": [
+        {
+          "seat": "VIP석",
+          "won": 143000
+        },
+        {
+          "seat": "R석",
+          "won": 132000
+        }
+      ],
+      "note": "8세 이상 관람, 공연 시간 120분.",
+      "ticketUrl": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=60604",
+      "sources": [
+        "https://ticket.yes24.com/Perf/60604",
+        "https://m.news.nate.com/view/20261223n00141"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "tv-kbs1-nationalsinging-20261227",
+      "singer": "전국노래자랑 연말결선 출연진",
+      "members": [
+        "영탁",
+        "이찬원",
+        "박서진",
+        "오유진"
+      ],
+      "title": "'전국노래자랑' 2026 연말결선 출연",
+      "kind": "방송",
+      "venue": "KBS1 전국노래자랑",
+      "shows": [
+        {
+          "date": "2026-12-27",
+          "time": "12:10"
+        }
+      ],
+      "note": "12월 6일 KBS홀에서 미리 녹화했어요. 진성·김용임·강문경·윤태화·미스김·이수연도 나와요.",
+      "sources": [
+        "https://www.newsinstar.com/news/article.html?no=84464",
+        "https://www.thepublic.kr/news/articleView.html?idxno=328978"
+      ],
+      "checked": "2026-12-23"
     },
     {
       "id": "songgain-adieu-2026",
@@ -415,12 +496,13 @@
       "venue": "부산 벡스코 오디토리움",
       "shows": [
         {
-          "date": "2026-12-31"
+          "date": "2026-12-31",
+          "time": "15:00,19:00"
         }
       ],
       "ticket": "NOL티켓",
-      "note": "무명전설 TOP7 (성리·하루·장한별·이루네·황윤성·정연호·이창민). 시간은 오후 1시·6시와 오후 3시·7시로 안내가 엇갈려요. 8세 이상 관람, 공연 시간 120분.",
-      "checked": "2026-12-17",
+      "note": "무명전설 TOP7 (성리·하루·장한별·이루네·황윤성·정연호·이창민). 8세 이상 관람, 공연 시간 120분.",
+      "checked": "2026-12-23",
       "searchName": "무명전설",
       "prices": [
         {
@@ -436,6 +518,31 @@
       "sources": [
         "https://nol.yanolja.com/ticket/products/26011605"
       ]
+    },
+    {
+      "id": "tv-kbs1-countdown-20261231",
+      "singer": "새해 카운트다운 출연진",
+      "members": [
+        "이찬원",
+        "손태진",
+        "전유진"
+      ],
+      "title": "'2027 카운트다운 쇼 LIGHT NOW' 출연 (이찬원 진행)",
+      "kind": "방송",
+      "venue": "KBS1 2027 카운트다운 쇼",
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "time": "23:00"
+        }
+      ],
+      "note": "서울 명동에서 생방송으로 해요. 이찬원과 지예은이 진행하고 이승기·바다·권은비 등도 나와요.",
+      "sources": [
+        "https://topstarnews.net/news/articleView.html?idxno=16306122",
+        "https://www.heraldmuse.com/article/10962591",
+        "https://www.junggunews.com/news/articleView.html?idxno=43187"
+      ],
+      "checked": "2026-12-23"
     },
     {
       "id": "kimyongbin-donghaeng-seongnam",
@@ -456,7 +563,7 @@
       "ticket": "NOL티켓",
       "prices": [
         {
-          "seat": "최상위석 (VIP·SR)",
+          "seat": "SR석",
           "won": 165000
         },
         {
@@ -468,8 +575,21 @@
           "won": 132000
         }
       ],
-      "checked": "2026-12-22",
-      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017205"
+      "checked": "2026-12-23",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017205",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-02T20:00"
+          }
+        ]
+      },
+      "note": "예스24에서도 예매할 수 있어요. 8세 이상 관람, 공연 시간 120분.",
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/18902",
+        "https://nol.yanolja.com/ticket/products/26017205"
+      ]
     },
     {
       "id": "jangminho-hosijeol-daegu",
@@ -571,10 +691,11 @@
       ],
       "title": "합동 콘서트 '투맨쇼' 부산",
       "kind": "합동 콘서트",
-      "venue": "부산 (공연장은 예매처에서 확인)",
+      "venue": "부산시민회관 대극장",
       "shows": [
         {
-          "date": "2027-01-09"
+          "date": "2027-01-09",
+          "time": "13:00,18:00"
         }
       ],
       "ticket": "예스24",
@@ -596,29 +717,64 @@
           }
         ]
       },
-      "checked": "2026-12-12",
-      "searchName": "투맨쇼"
+      "checked": "2026-12-23",
+      "searchName": "투맨쇼",
+      "note": "8세 이상 관람, 공연 시간 120분.",
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/18903",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16288041"
+      ]
     },
     {
       "id": "parkseojin-god-jeonju",
       "singer": "박서진",
       "title": "전국투어 'MY NAME IS SEOJIN : 갓' 전주",
       "kind": "콘서트",
-      "venue": "전주 (공연장은 예매처에서 확인)",
+      "venue": "전주 한국소리문화의전당 모악당",
       "shows": [
         {
-          "date": "2027-01-09"
+          "date": "2027-01-09",
+          "time": "17:00"
         },
         {
-          "date": "2027-01-10"
+          "date": "2027-01-10",
+          "time": "15:00"
         }
       ],
-      "note": "투어 공연은 오후 3시 또는 5시에 시작한다고 발표됐어요. 투어 정보는 티켓링크에서 안내해요.",
+      "note": "8세 이상 관람, 공연 시간 120분, 회차당 1인 4매까지 예매할 수 있어요.",
       "sale": {
-        "tba": true
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-11-12T19:00"
+          }
+        ]
       },
-      "checked": "2026-12-12",
-      "ticket": "티켓링크"
+      "checked": "2026-12-23",
+      "ticket": "티켓링크",
+      "prices": [
+        {
+          "seat": "VIP석",
+          "won": 165000
+        },
+        {
+          "seat": "R석",
+          "won": 154000
+        },
+        {
+          "seat": "S석",
+          "won": 132000
+        },
+        {
+          "seat": "A석",
+          "won": 121000
+        }
+      ],
+      "ticketUrl": "https://m.ticketlink.co.kr/product/66877",
+      "sources": [
+        "https://www.ticketlink.co.kr/help/notice/66476",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16274092"
+      ]
     },
     {
       "id": "sonbina-thelive-busan",
@@ -628,14 +784,35 @@
       "venue": "부산 KBS홀",
       "shows": [
         {
-          "date": "2027-01-09"
+          "date": "2027-01-09",
+          "time": "13:00,18:00"
         }
       ],
-      "note": "첫 전국투어의 첫 공연이에요. 시간·가격·예매 날짜는 아직 확인되지 않았어요.",
+      "note": "첫 전국투어의 첫 공연이에요. 8세 이상 관람, 공연 시간 120분.",
       "sources": [
-        "https://www.topstarnews.net/news/articleView.html?idxno=16292282"
+        "https://www.topstarnews.net/news/articleView.html?idxno=16292282",
+        "https://m.ticket.yes24.com/Notice/18910"
       ],
-      "checked": "2026-12-12"
+      "checked": "2026-12-23",
+      "ticket": "예스24",
+      "prices": [
+        {
+          "seat": "SR석",
+          "won": 154000
+        },
+        {
+          "seat": "R석",
+          "won": 132000
+        }
+      ],
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-04T19:00"
+          }
+        ]
+      }
     },
     {
       "id": "mumyeong-encore-gwangju",
@@ -786,21 +963,42 @@
       "singer": "박서진",
       "title": "전국투어 'MY NAME IS SEOJIN : 갓' 대구",
       "kind": "콘서트",
-      "venue": "대구 (공연장은 예매처에서 확인)",
+      "venue": "대구 엑스코 5층 컨벤션홀",
       "shows": [
         {
-          "date": "2027-01-23"
+          "date": "2027-01-23",
+          "time": "17:00"
         },
         {
-          "date": "2027-01-24"
+          "date": "2027-01-24",
+          "time": "15:00"
         }
       ],
-      "note": "투어 정보는 티켓링크에서 안내해요.",
-      "sale": {
-        "tba": true
-      },
-      "checked": "2026-12-12",
-      "ticket": "티켓링크"
+      "note": "예매가 열려 있어요. 8세 이상 관람, 공연 시간 120분, 회차당 1인 4매까지 예매할 수 있어요.",
+      "checked": "2026-12-23",
+      "ticket": "티켓링크",
+      "prices": [
+        {
+          "seat": "VIP석",
+          "won": 165000
+        },
+        {
+          "seat": "R석",
+          "won": 154000
+        },
+        {
+          "seat": "S석",
+          "won": 132000
+        },
+        {
+          "seat": "A석",
+          "won": 121000
+        }
+      ],
+      "ticketUrl": "https://m.ticketlink.co.kr/product/67270",
+      "sources": [
+        "https://www.ticketlink.co.kr/help/notice/66609"
+      ]
     },
     {
       "id": "jangyunjeong-pechanga-2027",
@@ -920,7 +1118,7 @@
           "time": "16:00"
         }
       ],
-      "note": "데뷔 후 첫 단독 콘서트예요. 대표곡 '배 띄워라'에서 이름을 따왔어요. 좌석은 VIP석과 R석이 있고, 휠체어석은 전화로만 예매할 수 있어요. 8세 이상 관람.",
+      "note": "데뷔 후 첫 단독 콘서트예요. 대표곡 '배 띄워라'에서 이름을 따왔어요. 휠체어석은 전화로만 예매할 수 있어요. 8세 이상 관람, 공연 시간 120분.",
       "sale": {
         "opens": [
           {
@@ -935,11 +1133,22 @@
         "https://www.slist.kr/news/articleView.html?idxno=789685",
         "https://www.jnilbo.com/news/articleView.html?idxno=90000093386",
         "https://www.starnewskorea.com/music/2026/12/14/2026121414254396710",
-        "https://trotbonbang.com/concerts/"
+        "https://trotbonbang.com/concerts/",
+        "https://nol.yanolja.com/ticket/products/26017757"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "ticket": "NOL티켓",
-      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017757"
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017757",
+      "prices": [
+        {
+          "seat": "VIP석",
+          "won": 165000
+        },
+        {
+          "seat": "R석",
+          "won": 143000
+        }
+      ]
     },
     {
       "id": "sonbina-thelive-daejeon",
@@ -979,6 +1188,90 @@
       "checked": "2026-12-12"
     },
     {
+      "id": "kimyongbin-donghaeng-daejeon",
+      "singer": "김용빈",
+      "title": "첫 단독 전국투어 '동행' 대전",
+      "kind": "콘서트",
+      "venue": "대전 충남대학교 정심화홀",
+      "shows": [
+        {
+          "date": "2027-01-30",
+          "time": "17:00"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "15:00"
+        }
+      ],
+      "ticket": "예스24",
+      "prices": [
+        {
+          "seat": "SR석",
+          "won": 165000
+        },
+        {
+          "seat": "R석",
+          "won": 143000
+        }
+      ],
+      "note": "8세 이상 관람, 공연 시간 120분.",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-08T20:00"
+          }
+        ]
+      },
+      "ticketUrl": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61396",
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/18920"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jinhaesung-ahnsunghoon-twoman-daegu",
+      "singer": "진해성·안성훈",
+      "members": [
+        "진해성",
+        "안성훈"
+      ],
+      "title": "합동 콘서트 '투맨쇼' 대구",
+      "kind": "합동 콘서트",
+      "venue": "대구 경북대학교 대강당",
+      "shows": [
+        {
+          "date": "2027-01-30",
+          "time": "13:00,18:00"
+        }
+      ],
+      "ticket": "예스24",
+      "prices": [
+        {
+          "seat": "R석",
+          "won": 154000
+        },
+        {
+          "seat": "S석",
+          "won": 143000
+        }
+      ],
+      "note": "8세 이상 관람, 공연 시간 120분.",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-09T14:00"
+          }
+        ]
+      },
+      "searchName": "투맨쇼",
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/18941"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
       "id": "sonbina-thelive-goyang",
       "singer": "손빈아",
       "title": "2027 첫 전국투어 '더 라이브(THE LIVE)' 고양",
@@ -989,11 +1282,106 @@
           "date": "2027-02-13"
         }
       ],
-      "note": "투어 첫 공연은 1월 9일 부산이에요. 이 공연의 시간·가격·예매 날짜는 아직 확인되지 않았어요.",
+      "note": "투어 첫 공연은 1월 9일 부산이에요. 이 공연의 시간·가격은 아직 나오지 않았고, 예매 날짜는 따로 알린다고 해요.",
       "sources": [
-        "https://www.topstarnews.net/news/articleView.html?idxno=16292282"
+        "https://www.topstarnews.net/news/articleView.html?idxno=16292282",
+        "https://m.ticket.yes24.com/Notice/18909"
       ],
-      "checked": "2026-12-12"
+      "checked": "2026-12-23",
+      "sale": {
+        "tba": true
+      }
+    },
+    {
+      "id": "kimyongbin-donghaeng-jeonju",
+      "singer": "김용빈",
+      "title": "첫 단독 전국투어 '동행' 전주",
+      "kind": "콘서트",
+      "venue": "전주 한국소리문화의전당 모악당",
+      "shows": [
+        {
+          "date": "2027-02-13",
+          "time": "17:00"
+        },
+        {
+          "date": "2027-02-14",
+          "time": "15:00"
+        }
+      ],
+      "ticket": "예스24",
+      "prices": [
+        {
+          "seat": "SR석",
+          "won": 165000
+        },
+        {
+          "seat": "R석",
+          "won": 143000
+        },
+        {
+          "seat": "S석",
+          "won": 132000
+        }
+      ],
+      "note": "8세 이상 관람, 공연 시간 120분.",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-15T20:00"
+          }
+        ]
+      },
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/18966",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16301310"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jinhaesung-ahnsunghoon-twoman-seongnam",
+      "singer": "진해성·안성훈",
+      "members": [
+        "진해성",
+        "안성훈"
+      ],
+      "title": "합동 콘서트 '투맨쇼' 성남",
+      "kind": "합동 콘서트",
+      "venue": "성남아트센터 오페라하우스",
+      "shows": [
+        {
+          "date": "2027-02-13",
+          "time": "14:00,19:00"
+        }
+      ],
+      "ticket": "NOL티켓",
+      "prices": [
+        {
+          "seat": "R석",
+          "won": 154000
+        },
+        {
+          "seat": "S석",
+          "won": 143000
+        }
+      ],
+      "note": "예스24에서도 예매할 수 있어요. 8세 이상 관람, 공연 시간 120분.",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-16T14:00"
+          }
+        ]
+      },
+      "searchName": "투맨쇼",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017702",
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/18984",
+        "https://nol.yanolja.com/ticket/products/26017702",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16302094"
+      ],
+      "checked": "2026-12-23"
     },
     {
       "id": "mumyeong-encore-seoul",
@@ -1091,55 +1479,95 @@
       "singer": "박서진",
       "title": "전국투어 'MY NAME IS SEOJIN : 갓' 대전",
       "kind": "콘서트",
-      "venue": "대전 (공연장은 예매처에서 확인)",
+      "venue": "대전 충남대학교 정심화홀",
       "shows": [
         {
-          "date": "2027-02-20"
+          "date": "2027-02-20",
+          "time": "17:00"
         },
         {
-          "date": "2027-02-21"
+          "date": "2027-02-21",
+          "time": "15:00"
         }
       ],
-      "note": "투어 정보는 티켓링크에서 안내해요.",
+      "note": "8세 이상 관람. 예매 날짜는 티켓링크에서 따로 알려요.",
       "sale": {
         "tba": true
       },
-      "checked": "2026-12-12",
-      "ticket": "티켓링크"
+      "checked": "2026-12-23",
+      "ticket": "티켓링크",
+      "sources": [
+        "https://www.newsbuzz.co.kr/news/articleView.html?idxno=27933",
+        "https://www.ticketlink.co.kr/help/notice/66320"
+      ]
     },
     {
       "id": "sonbina-thelive-changwon",
       "singer": "손빈아",
       "title": "2027 첫 전국투어 '더 라이브(THE LIVE)' 창원",
       "kind": "콘서트",
-      "venue": "창원 3·15아트홀",
+      "venue": "창원 3·15아트홀 대극장",
       "shows": [
         {
           "date": "2027-02-20"
         }
       ],
-      "note": "투어 첫 공연은 1월 9일 부산이에요. 이 공연의 시간·가격·예매 날짜는 아직 확인되지 않았어요.",
+      "note": "투어 첫 공연은 1월 9일 부산이에요. 이 공연의 시간·가격은 아직 나오지 않았고, 예매 날짜는 따로 알린다고 해요.",
       "sources": [
-        "https://www.topstarnews.net/news/articleView.html?idxno=16292282"
+        "https://www.topstarnews.net/news/articleView.html?idxno=16292282",
+        "https://m.ticket.yes24.com/Notice/18909"
       ],
-      "checked": "2026-12-12"
+      "checked": "2026-12-23",
+      "sale": {
+        "tba": true
+      }
     },
     {
       "id": "sontaejin-bonvoyage-goyang",
       "singer": "손태진",
       "title": "2027 전국투어 'Bon Voyage' 고양",
       "kind": "콘서트",
-      "venue": "고양 (공연장은 예매처에서 확인)",
+      "venue": "고양아람누리 아람극장",
       "shows": [
         {
-          "date": "2027-02-27"
+          "date": "2027-02-27",
+          "time": "17:00"
         },
         {
-          "date": "2027-02-28"
+          "date": "2027-02-28",
+          "time": "15:00"
         }
       ],
       "ticket": "NOL티켓",
-      "checked": "2026-12-12"
+      "checked": "2026-12-23",
+      "prices": [
+        {
+          "seat": "VIP석",
+          "won": 165000
+        },
+        {
+          "seat": "R석",
+          "won": 143000
+        },
+        {
+          "seat": "S석",
+          "won": 121000
+        }
+      ],
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-17T19:00"
+          }
+        ]
+      },
+      "note": "예스24에서도 예매할 수 있어요. 8세 이상 관람, 공연 시간 150분, 회차당 1인 8매.",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017508",
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/18981",
+        "https://nol.yanolja.com/ticket/products/26017508"
+      ]
     },
     {
       "id": "sonbina-thelive-daegu",
@@ -1152,53 +1580,115 @@
           "date": "2027-02-27"
         }
       ],
-      "note": "투어 첫 공연은 1월 9일 부산이에요. 이 공연의 시간·가격·예매 날짜는 아직 확인되지 않았어요.",
+      "note": "투어 첫 공연은 1월 9일 부산이에요. 이 공연의 시간·가격은 아직 나오지 않았고, 예매 날짜는 따로 알린다고 해요.",
       "sources": [
-        "https://www.topstarnews.net/news/articleView.html?idxno=16292282"
+        "https://www.topstarnews.net/news/articleView.html?idxno=16292282",
+        "https://m.ticket.yes24.com/Notice/18909"
       ],
-      "checked": "2026-12-12"
+      "checked": "2026-12-23",
+      "sale": {
+        "tba": true
+      }
+    },
+    {
+      "id": "kimyongbin-donghaeng-busan",
+      "singer": "김용빈",
+      "title": "첫 단독 전국투어 '동행' 부산",
+      "kind": "콘서트",
+      "venue": "부산 벡스코 오디토리움",
+      "shows": [
+        {
+          "date": "2027-02-27",
+          "time": "17:00"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "15:00"
+        }
+      ],
+      "ticket": "예스24",
+      "prices": [
+        {
+          "seat": "SR석",
+          "won": 165000
+        },
+        {
+          "seat": "R석",
+          "won": 143000
+        },
+        {
+          "seat": "S석",
+          "won": 132000
+        }
+      ],
+      "note": "8세 이상 관람, 공연 시간 120분.",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-22T20:00"
+          }
+        ]
+      },
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/18998",
+        "https://www.jemin.com/news/articleView.html?idxno=852243"
+      ],
+      "checked": "2026-12-23"
     },
     {
       "id": "parkseojin-god-busan",
       "singer": "박서진",
       "title": "전국투어 'MY NAME IS SEOJIN : 갓' 부산",
       "kind": "콘서트",
-      "venue": "부산 (공연장은 예매처에서 확인)",
+      "venue": "부산 벡스코 오디토리움",
       "shows": [
         {
-          "date": "2027-03-06"
+          "date": "2027-03-06",
+          "time": "17:00"
         },
         {
-          "date": "2027-03-07"
+          "date": "2027-03-07",
+          "time": "15:00"
         }
       ],
-      "note": "투어 정보는 티켓링크에서 안내해요.",
+      "note": "8세 이상 관람. 예매 날짜는 티켓링크에서 따로 알려요.",
       "sale": {
         "tba": true
       },
-      "checked": "2026-12-12",
-      "ticket": "티켓링크"
+      "checked": "2026-12-23",
+      "ticket": "티켓링크",
+      "sources": [
+        "https://www.newsbuzz.co.kr/news/articleView.html?idxno=27933",
+        "https://www.ticketlink.co.kr/help/notice/66320"
+      ]
     },
     {
       "id": "parkseojin-god-incheon",
       "singer": "박서진",
       "title": "전국투어 'MY NAME IS SEOJIN : 갓' 인천 (투어 마지막)",
       "kind": "콘서트",
-      "venue": "인천 (공연장은 예매처에서 확인)",
+      "venue": "인천 송도컨벤시아 4홀",
       "shows": [
         {
-          "date": "2027-03-27"
+          "date": "2027-03-27",
+          "time": "17:00"
         },
         {
-          "date": "2027-03-28"
+          "date": "2027-03-28",
+          "time": "15:00"
         }
       ],
-      "note": "투어 정보는 티켓링크에서 안내해요.",
+      "note": "8세 이상 관람. 예매 날짜는 티켓링크에서 따로 알려요.",
       "sale": {
         "tba": true
       },
-      "checked": "2026-12-12",
-      "ticket": "티켓링크"
+      "checked": "2026-12-23",
+      "ticket": "티켓링크",
+      "sources": [
+        "https://www.newsbuzz.co.kr/news/articleView.html?idxno=27933",
+        "https://www.ticketlink.co.kr/help/notice/66320"
+      ]
     },
     {
       "id": "prog-tvchosun-mistertrot4",
@@ -1223,7 +1713,7 @@
         "https://www.ksen.co.kr/news/article.html?no=222771",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "prog-tvchosun-burningfriday",
@@ -1247,7 +1737,7 @@
         "https://www.specialtimes.co.kr/news/articleView.html?idxno=498213",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "prog-kbs1-gayomudae",
@@ -1271,7 +1761,7 @@
         "https://www.thefairnews.co.kr/news/articleView.html?idxno=98209",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "prog-sbslife-thetrotshow",
@@ -1295,7 +1785,7 @@
         "https://www.topstarnews.net/news/articleView.html?idxno=16289557",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "id": "prog-kbs1-nationalsinging",
@@ -1314,11 +1804,36 @@
           "time": "12:10"
         }
       ],
-      "note": "매주 일요일 낮 12시 10분. 해마다 12월 마지막 주에는 연말결선 특집을 해요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "note": "매주 일요일 낮 12시 10분. 12월 27일은 2026 연말결선이에요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
-        "https://enter.etoday.co.kr/news/view/290372"
+        "https://enter.etoday.co.kr/news/view/290372",
+        "https://www.newsinstar.com/news/article.html?no=84464"
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "prog-mbn-legendman",
+      "singer": "전설의 사내",
+      "title": "전설의 사내 (무명전설 TOP7 음악 예능)",
+      "kind": "방송",
+      "forAll": true,
+      "venue": "MBN 전설의 사내",
+      "shows": [
+        {
+          "date": "2026-12-29",
+          "time": "21:40"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "21:40"
+        }
+      ],
+      "note": "매주 화요일 밤 9시 40분. 진행은 장민호·양세형이고 성리·하루·장한별 등 무명전설 TOP7이 나와요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "sources": [
+        "https://www.newscj.com/news/articleView.html?idxno=3447015",
+        "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%84%A4%EC%9D%98_%EC%82%AC%EB%82%B4"
+      ],
+      "checked": "2026-12-23"
     }
   ]
 }
