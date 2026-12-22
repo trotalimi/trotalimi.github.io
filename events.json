@@ -140,7 +140,7 @@
       ],
       "ticket": "티켓링크",
       "note": "출연: 진성·성민·안성훈·삼총사·박군·정다경·오유진·김태연·이수연. 시작 시간은 오후 5시·6시로 보도가 엇갈려요.",
-      "checked": "2026-12-18",
+      "checked": "2026-12-22",
       "searchName": "Merry TROT-mas",
       "prices": [
         {
@@ -158,7 +158,8 @@
       ],
       "sources": [
         "https://www.topstarnews.net/news/articleView.html?idxno=16276572"
-      ]
+      ],
+      "ticketUrl": "https://m.ticketlink.co.kr/product/66832"
     },
     {
       "id": "mumyeong-encore-suwon",
@@ -308,7 +309,8 @@
           "won": 132000
         }
       ],
-      "checked": "2026-12-12"
+      "checked": "2026-12-22",
+      "ticketUrl": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61224"
     },
     {
       "id": "songgain-birthday-fanmeeting-2026",
@@ -466,7 +468,8 @@
           "won": 132000
         }
       ],
-      "checked": "2026-12-12"
+      "checked": "2026-12-22",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017205"
     },
     {
       "id": "jangminho-hosijeol-daegu",
@@ -934,8 +937,9 @@
         "https://www.starnewskorea.com/music/2026/12/14/2026121414254396710",
         "https://trotbonbang.com/concerts/"
       ],
-      "checked": "2026-12-16",
-      "ticket": "NOL티켓"
+      "checked": "2026-12-22",
+      "ticket": "NOL티켓",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017757"
     },
     {
       "id": "sonbina-thelive-daejeon",
