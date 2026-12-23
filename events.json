@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
     {
       "id": "jeonyujin-yeonggwang-2026",
@@ -140,8 +140,8 @@
         }
       ],
       "ticket": "티켓링크",
-      "note": "출연: 진성·성민·안성훈·삼총사·박군·정다경·오유진·김태연·이수연. 공연 시간 150분, 만 7세 이상 관람.",
-      "checked": "2026-12-23",
+      "note": "출연: 진성·성민·안성훈·삼총사·박군·정다경·오유진·김태연·이수연 (티켓링크 공지). 안성훈은 12월에 소속사를 옮겼고, 12월 23일 기사마다 이름이 있는 곳과 없는 곳이 있어요. 공연 시간 150분, 만 7세 이상 관람.",
+      "checked": "2026-12-24",
       "searchName": "Merry TROT-mas",
       "prices": [
         {
@@ -159,9 +159,14 @@
       ],
       "sources": [
         "https://www.topstarnews.net/news/articleView.html?idxno=16276572",
-        "https://www.ticketlink.co.kr/help/notice/66388"
+        "https://www.ticketlink.co.kr/help/notice/66388",
+        "https://www.hansbiz.co.kr/news/articleView.html?idxno=897831",
+        "https://www.sportsworldi.com/newsView/20261223513515",
+        "https://topstarnews.net/news/articleView.html?idxno=16307869"
       ],
-      "ticketUrl": "https://m.ticketlink.co.kr/product/66832"
+      "ticketUrl": "https://m.ticketlink.co.kr/product/66832",
+      "status": "매진",
+      "statusNote": "토탈셋이 12월 23일 전석 매진됐다고 밝혔어요"
     },
     {
       "id": "mumyeong-encore-suwon",
@@ -380,7 +385,7 @@
         "https://sports.khan.co.kr/article/202612141009003",
         "https://sports.khan.co.kr/article/202612101142003"
       ],
-      "checked": "2026-12-18"
+      "checked": "2026-12-24"
     },
     {
       "id": "jangyunjeong-themaster-daegu-2026",
@@ -436,13 +441,13 @@
         "https://www.newsinstar.com/news/article.html?no=84464",
         "https://www.thepublic.kr/news/articleView.html?idxno=328978"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "songgain-adieu-2026",
       "singer": "송가인",
-      "title": "연말 콘서트 'Adieu 2026'",
-      "kind": "콘서트",
+      "title": "영천 송년음악회 '아듀 2026'",
+      "kind": "합동 콘서트",
       "venue": "영천시민회관 스타홀",
       "shows": [
         {
@@ -457,7 +462,7 @@
         }
       ],
       "priceNote": "영천 시민은 5,000원",
-      "note": "예매는 12월 7일 오전 9시에 열렸어요.",
+      "note": "뮤지컬 배우 홍지민과 선우도 함께 나와요. 다른 지역에 사시면 인터넷으로만 살 수 있어요(현장 구매는 영천 시민만). 8세 이상 관람, 1인 4매까지, 공연 시간 100분.",
       "sale": {
         "opens": [
           {
@@ -466,7 +471,11 @@
           }
         ]
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-24",
+      "ticketName": "영천시민회관",
+      "sources": [
+        "https://www.topstarnews.net/news/articleView.html?idxno=16294257"
+      ]
     },
     {
       "id": "jeonyujin-joayong-2026",
@@ -481,8 +490,12 @@
         }
       ],
       "priceNote": "전석 무료",
-      "note": "용인문화재단 주최",
-      "checked": "2026-12-12"
+      "note": "용인문화재단·용인예총 공연이에요. 관람 신청은 12월 10일부터 용인 시민만 재단 홈페이지에서 받았어요. 웨스턴심포니오케스트라, 메조소프라노 신현선, 테너 손민호도 나와요. 초등학생 이상 관람. 문의 031-260-3358",
+      "checked": "2026-12-24",
+      "sources": [
+        "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321233",
+        "https://www.mhns.co.kr/news/articleView.html?idxno=772228"
+      ]
     },
     {
       "id": "mumyeong-encore-busan",
@@ -543,6 +556,26 @@
         "https://www.junggunews.com/news/articleView.html?idxno=43187"
       ],
       "checked": "2026-12-23"
+    },
+    {
+      "id": "tv-kbs2-theseasons-20270101",
+      "singer": "임영웅",
+      "title": "'더 시즌즈-성시경의 고막남친' 신년 특집 출연",
+      "kind": "방송",
+      "venue": "KBS2 더 시즌즈-성시경의 고막남친",
+      "shows": [
+        {
+          "date": "2027-01-01",
+          "time": "22:20"
+        }
+      ],
+      "note": "임영웅이 '더 시즌즈'에 처음 나와요. 성시경과 듀엣 무대도 있어요. 평소(밤 11시 10분)보다 이른 시각이고 새해에는 편성이 바뀔 수 있으니, 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "sources": [
+        "https://news.tf.co.kr/read/entertain/2403402.htm",
+        "https://www.mediafine.co.kr/news/articleView.html?idxno=97189",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16305700"
+      ],
+      "checked": "2026-12-24"
     },
     {
       "id": "kimyongbin-donghaeng-seongnam",
@@ -882,7 +915,25 @@
           }
         ]
       },
-      "checked": "2026-12-12"
+      "checked": "2026-12-24",
+      "prices": [
+        {
+          "seat": "SR석",
+          "won": 154000
+        },
+        {
+          "seat": "R석",
+          "won": 143000
+        },
+        {
+          "seat": "S석",
+          "won": 132000
+        }
+      ],
+      "note": "초등학생 이상 관람, 공연 시간 120분. 1인 4매까지 예매할 수 있어요 (선예매로 산 표 포함).",
+      "sources": [
+        "https://www.topstarnews.net/news/articleView.html?idxno=16272624"
+      ]
     },
     {
       "id": "mumyeong-cheonan",
@@ -1384,6 +1435,37 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "ohyujin-jinsungshow-anseong-2027",
+      "singer": "진성 (특별출연 오유진)",
+      "members": [
+        "오유진"
+      ],
+      "title": "진성 단독 토크콘서트 '진성쑈' 안성",
+      "kind": "합동 콘서트",
+      "venue": "안성 안성맞춤아트홀 대공연장",
+      "shows": [
+        {
+          "date": "2027-02-13",
+          "time": "13:00,17:00"
+        }
+      ],
+      "ticket": "예스24",
+      "note": "진성의 토크콘서트에 오유진이 특별출연해요. 가격은 아직 확인되지 않았어요. 문의 1644-3031",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-30T13:00"
+          }
+        ]
+      },
+      "searchName": "진성쑈",
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/19022"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
       "id": "mumyeong-encore-seoul",
       "singer": "무명전설 TOP7",
       "members": [
@@ -1705,15 +1787,20 @@
         {
           "date": "2026-12-31",
           "time": "22:00"
+        },
+        {
+          "date": "2027-01-07",
+          "time": "22:00"
         }
       ],
-      "note": "매주 목요일 밤 10시. 12월 24일은 2회 '현역과 비현역의 한판 승부'예요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "note": "매주 목요일 밤 10시. 12월 24일은 2회 '현역과 비현역의 한판 승부'예요. 이름을 가리고 목소리로만 평가받는 '현역부X'가 나와요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
         "https://www.koreaiin.com/news/1005726",
         "https://www.ksen.co.kr/news/article.html?no=222771",
-        "https://trotbonbang.com/programs/"
+        "https://trotbonbang.com/programs/",
+        "https://news.nate.com/view/20261224n00432"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "prog-tvchosun-burningfriday",
@@ -1737,7 +1824,7 @@
         "https://www.specialtimes.co.kr/news/articleView.html?idxno=498213",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "prog-kbs1-gayomudae",
@@ -1761,7 +1848,7 @@
         "https://www.thefairnews.co.kr/news/articleView.html?idxno=98209",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "prog-sbslife-thetrotshow",
@@ -1785,7 +1872,7 @@
         "https://www.topstarnews.net/news/articleView.html?idxno=16289557",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "prog-kbs1-nationalsinging",
@@ -1809,7 +1896,7 @@
         "https://enter.etoday.co.kr/news/view/290372",
         "https://www.newsinstar.com/news/article.html?no=84464"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "prog-mbn-legendman",
@@ -1833,7 +1920,7 @@
         "https://www.newscj.com/news/articleView.html?idxno=3447015",
         "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%84%A4%EC%9D%98_%EC%82%AC%EB%82%B4"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     }
   ]
 }
