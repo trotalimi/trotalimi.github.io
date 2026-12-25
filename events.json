@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "events": [
-    {
-      "id": "jeonyujin-yeonggwang-2026",
-      "singer": "전유진",
-      "title": "2026 송년특집 '전유진과 함께하는 열린음악회'",
-      "kind": "합동 콘서트",
-      "venue": "영광문화예술의전당 대공연장",
-      "shows": [
-        {
-          "date": "2026-12-17",
-          "time": "19:00"
-        }
-      ],
-      "ticket": "티켓링크",
-      "prices": [
-        {
-          "seat": "전석",
-          "won": 10000
-        }
-      ],
-      "priceNote": "영광군민은 3,000원 (1인 4매까지)",
-      "note": "영광군 송년 공연이에요(KBS 방송 프로그램은 아니에요). 소프라노 김아름, 테너 민영욱, 클나무필하모닉오케스트라가 함께하고 사회는 홍석우예요. 영광문화예술의전당 안내데스크에서도 표를 살 수 있어요.",
-      "sources": [
-        "https://www.timenews.co.kr/article/1776624",
-        "https://www.webeconomy.co.kr/news/articleView.html?idxno=2400805"
-      ],
-      "checked": "2026-12-16"
-    },
     {
       "id": "leechanwon-chance-2026",
       "singer": "이찬원",
@@ -237,7 +210,7 @@
           }
         ]
       },
-      "checked": "2026-12-23",
+      "checked": "2026-12-26",
       "prices": [
         {
           "seat": "화이트석",
@@ -296,7 +269,7 @@
           }
         ]
       },
-      "checked": "2026-12-23",
+      "checked": "2026-12-26",
       "ticketUrl": "https://m.ticketlink.co.kr/product/66697",
       "sources": [
         "https://www.ticketlink.co.kr/help/notice/66325"
@@ -360,7 +333,7 @@
         "https://www.topstarnews.net/news/articleView.html?idxno=16290695",
         "https://www.tenasia.co.kr/article/2026120994094"
       ],
-      "checked": "2026-12-12"
+      "checked": "2026-12-26"
     },
     {
       "id": "tv-kbs2-entertainmentawards-20261226",
@@ -385,7 +358,7 @@
         "https://sports.khan.co.kr/article/202612141009003",
         "https://sports.khan.co.kr/article/202612101142003"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     },
     {
       "id": "jangyunjeong-themaster-daegu-2026",
@@ -416,7 +389,7 @@
         "https://ticket.yes24.com/Perf/60604",
         "https://m.news.nate.com/view/20261223n00141"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-26"
     },
     {
       "id": "tv-kbs1-nationalsinging-20261227",
@@ -441,7 +414,7 @@
         "https://www.newsinstar.com/news/article.html?no=84464",
         "https://www.thepublic.kr/news/articleView.html?idxno=328978"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     },
     {
       "id": "songgain-adieu-2026",
@@ -471,7 +444,7 @@
           }
         ]
       },
-      "checked": "2026-12-24",
+      "checked": "2026-12-26",
       "ticketName": "영천시민회관",
       "sources": [
         "https://www.topstarnews.net/news/articleView.html?idxno=16294257"
@@ -515,7 +488,7 @@
       ],
       "ticket": "NOL티켓",
       "note": "무명전설 TOP7 (성리·하루·장한별·이루네·황윤성·정연호·이창민). 8세 이상 관람, 공연 시간 120분.",
-      "checked": "2026-12-23",
+      "checked": "2026-12-26",
       "searchName": "무명전설",
       "prices": [
         {
@@ -529,7 +502,8 @@
       ],
       "ticketUrl": "https://nol.yanolja.com/ticket/products/26011605",
       "sources": [
-        "https://nol.yanolja.com/ticket/products/26011605"
+        "https://nol.yanolja.com/ticket/products/26011605",
+        "https://www.jnilbo.com/news/articleView.html?idxno=90000098433"
       ]
     },
     {
@@ -555,7 +529,7 @@
         "https://www.heraldmuse.com/article/10962591",
         "https://www.junggunews.com/news/articleView.html?idxno=43187"
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-26"
     },
     {
       "id": "tv-kbs2-theseasons-20270101",
@@ -566,16 +540,17 @@
       "shows": [
         {
           "date": "2027-01-01",
-          "time": "22:20"
+          "time": "21:45"
         }
       ],
-      "note": "임영웅이 '더 시즌즈'에 처음 나와요. 성시경과 듀엣 무대도 있어요. 평소(밤 11시 10분)보다 이른 시각이고 새해에는 편성이 바뀔 수 있으니, 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "note": "임영웅이 '더 시즌즈'에 처음 나와요. 성시경과 듀엣 무대도 있어요. KBS 편성표에는 밤 9시 45분 시작이에요(12월 21일 기사에는 밤 10시 20분으로 나왔어요). 새해에는 편성이 바뀔 수 있으니, 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
         "https://news.tf.co.kr/read/entertain/2403402.htm",
         "https://www.mediafine.co.kr/news/articleView.html?idxno=97189",
-        "https://www.topstarnews.net/news/articleView.html?idxno=16305700"
+        "https://www.topstarnews.net/news/articleView.html?idxno=16305700",
+        "https://www.stardailynews.co.kr/news/articleView.html?idxno=604813"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     },
     {
       "id": "kimyongbin-donghaeng-seongnam",
@@ -846,6 +821,45 @@
           }
         ]
       }
+    },
+    {
+      "id": "janghanbyeol-haru-trotplanet-seoul-2027",
+      "singer": "하루 (진행 장한별)",
+      "members": [
+        "장한별"
+      ],
+      "title": "'2027 하루 콘서트 : 트롯플래닛' (장한별 진행)",
+      "kind": "합동 콘서트",
+      "venue": "서울 연세대학교 백주년콘서트홀",
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "time": "19:00"
+        }
+      ],
+      "ticket": "티켓링크",
+      "prices": [
+        {
+          "seat": "전석",
+          "won": 110000
+        }
+      ],
+      "note": "무명전설 준우승 하루의 단독 콘서트이고, 장한별은 진행자로 나와요. 7세 이상 관람, 공연 시간 100분.",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-28T10:00"
+          }
+        ]
+      },
+      "searchName": "하루 트롯플래닛",
+      "sources": [
+        "https://www.ticketlink.co.kr/help/notice/66870",
+        "https://www.thepublic.kr/news/articleView.html?idxno=333229",
+        "https://www.thepublic.kr/news/articleView.html?idxno=333044"
+      ],
+      "checked": "2026-12-26"
     },
     {
       "id": "mumyeong-encore-gwangju",
@@ -1572,16 +1586,37 @@
           "time": "15:00"
         }
       ],
-      "note": "8세 이상 관람. 예매 날짜는 티켓링크에서 따로 알려요.",
+      "note": "예매가 열려 있어요. 8세 이상 관람, 공연 시간 120분, 회차당 1인 4매까지 예매할 수 있어요.",
       "sale": {
-        "tba": true
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2026-12-17T19:00"
+          }
+        ]
       },
-      "checked": "2026-12-23",
+      "checked": "2026-12-26",
       "ticket": "티켓링크",
       "sources": [
         "https://www.newsbuzz.co.kr/news/articleView.html?idxno=27933",
-        "https://www.ticketlink.co.kr/help/notice/66320"
-      ]
+        "https://www.ticketlink.co.kr/help/notice/66320",
+        "https://www.ticketlink.co.kr/help/notice/66786"
+      ],
+      "prices": [
+        {
+          "seat": "VIP석",
+          "won": 165000
+        },
+        {
+          "seat": "R석",
+          "won": 143000
+        },
+        {
+          "seat": "S석",
+          "won": 121000
+        }
+      ],
+      "ticketUrl": "https://m.ticketlink.co.kr/product/67694"
     },
     {
       "id": "sonbina-thelive-changwon",
@@ -1781,10 +1816,6 @@
       "venue": "TV조선 미스터트롯4",
       "shows": [
         {
-          "date": "2026-12-24",
-          "time": "22:00"
-        },
-        {
           "date": "2026-12-31",
           "time": "22:00"
         },
@@ -1793,14 +1824,15 @@
           "time": "22:00"
         }
       ],
-      "note": "매주 목요일 밤 10시. 12월 24일은 2회 '현역과 비현역의 한판 승부'예요. 이름을 가리고 목소리로만 평가받는 '현역부X'가 나와요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "note": "매주 목요일 밤 10시. 12월 31일은 3회이고, TV조선 편성표에 결방 없이 올라와 있어요. 새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
         "https://www.koreaiin.com/news/1005726",
         "https://www.ksen.co.kr/news/article.html?no=222771",
         "https://trotbonbang.com/programs/",
-        "https://news.nate.com/view/20261224n00432"
+        "https://news.nate.com/view/20261224n00432",
+        "https://broadcast.tvchosun.com/onair/schedule/today.cstv?ch=tvchosun&date=20261231"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     },
     {
       "id": "prog-tvchosun-burningfriday",
@@ -1811,20 +1843,21 @@
       "venue": "TV조선 미스&미스터 불타는 금요일",
       "shows": [
         {
-          "date": "2026-12-25",
+          "date": "2027-01-01",
           "time": "22:00"
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-08",
           "time": "22:00"
         }
       ],
-      "note": "매주 금요일 밤 10시. 진행은 붐·안성훈이에요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "note": "매주 금요일 밤 10시. 1월 1일은 4회이고, TV조선 편성표에 결방 없이 올라와 있어요. 진행은 붐·안성훈이에요. 새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
         "https://www.specialtimes.co.kr/news/articleView.html?idxno=498213",
-        "https://trotbonbang.com/programs/"
+        "https://trotbonbang.com/programs/",
+        "https://broadcast.tvchosun.com/onair/schedule/today.cstv?ch=tvchosun&date=20270101"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     },
     {
       "id": "prog-kbs1-gayomudae",
@@ -1848,7 +1881,7 @@
         "https://www.thefairnews.co.kr/news/articleView.html?idxno=98209",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     },
     {
       "id": "prog-sbslife-thetrotshow",
@@ -1872,7 +1905,7 @@
         "https://www.topstarnews.net/news/articleView.html?idxno=16289557",
         "https://trotbonbang.com/programs/"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     },
     {
       "id": "prog-kbs1-nationalsinging",
@@ -1896,7 +1929,7 @@
         "https://enter.etoday.co.kr/news/view/290372",
         "https://www.newsinstar.com/news/article.html?no=84464"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     },
     {
       "id": "prog-mbn-legendman",
@@ -1918,9 +1951,10 @@
       "note": "매주 화요일 밤 9시 40분. 진행은 장민호·양세형이고 성리·하루·장한별 등 무명전설 TOP7이 나와요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
         "https://www.newscj.com/news/articleView.html?idxno=3447015",
-        "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%84%A4%EC%9D%98_%EC%82%AC%EB%82%B4"
+        "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%84%A4%EC%9D%98_%EC%82%AC%EB%82%B4",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16307654"
       ],
-      "checked": "2026-12-24"
+      "checked": "2026-12-26"
     }
   ]
 }
