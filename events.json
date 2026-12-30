@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "id": "totalset-merry-trotmas",
@@ -321,7 +321,7 @@
       ],
       "priceNote": "전석 무료",
       "note": "용인문화재단·용인예총 공연이에요. 관람 신청은 12월 10일부터 용인 시민만 재단 홈페이지에서 받았어요. 웨스턴심포니오케스트라, 메조소프라노 신현선, 테너 손민호도 나와요. 초등학생 이상 관람. 문의 031-260-3358",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "sources": [
         "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321233",
         "https://www.mhns.co.kr/news/articleView.html?idxno=772228"
@@ -385,9 +385,10 @@
       "sources": [
         "https://topstarnews.net/news/articleView.html?idxno=16306122",
         "https://www.heraldmuse.com/article/10962591",
-        "https://www.junggunews.com/news/articleView.html?idxno=43187"
+        "https://www.junggunews.com/news/articleView.html?idxno=43187",
+        "https://news.jkn.co.kr/post/1209342"
       ],
-      "checked": "2026-12-26"
+      "checked": "2026-12-30"
     },
     {
       "id": "janghanbyeol-ganjeolgot-ulsan-2026",
@@ -401,14 +402,19 @@
           "time": "21:30"
         }
       ],
-      "note": "추혁진·지원이·딴따라패밀리·브리즈·장재호도 나와요. 9시 30분은 콘서트 시작 시각이고, 장한별이 나오는 순서는 안내되지 않았어요.",
+      "status": "취소",
+      "statusNote": "강풍·한파 예보로 울주군이 12월 29일 해맞이 행사를 모두 취소했어요",
+      "note": "장한별·추혁진·지원이·딴따라패밀리·브리즈·장재호가 나올 예정이었어요. 전야제, 해맞이 공연, 드론쇼, 불꽃쇼도 모두 열리지 않아요.",
       "searchName": "간절곶 해맞이",
       "sources": [
+        "https://news.jkn.co.kr/post/1207073",
+        "https://m.sedaily.com/article/20132124",
+        "https://go.seoul.co.kr/news/newsView.php?id=20261229500122",
         "https://www.geconomy.co.kr/news/article.html?no=327099",
         "https://m.sedaily.com/article/20128503",
         "https://www.thepublic.kr/news/articleView.html?idxno=332312"
       ],
-      "checked": "2026-12-29"
+      "checked": "2026-12-30"
     },
     {
       "id": "tv-kbs2-theseasons-20270101",
@@ -432,6 +438,30 @@
       "checked": "2026-12-26"
     },
     {
+      "id": "tv-kbs1-nationalsinging-20270103",
+      "singer": "전국노래자랑 초대가수",
+      "members": [
+        "박서진",
+        "장한별"
+      ],
+      "title": "전국노래자랑 '경북 포항시 편' 출연",
+      "kind": "방송",
+      "venue": "KBS1 전국노래자랑",
+      "shows": [
+        {
+          "date": "2027-01-03",
+          "time": "12:10"
+        }
+      ],
+      "note": "새해 첫 방송이에요. 김연자·미스김·이수연도 나와요. 10월 27일 포항 영일대해수욕장에서 녹화했어요. 새해에는 편성이 바뀔 수 있으니, 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "sources": [
+        "https://www.gukjenews.com/news/articleView.html?idxno=3734230",
+        "https://www.thepublic.kr/news/articleView.html?idxno=332356",
+        "https://news.jkn.co.kr/post/1200116"
+      ],
+      "checked": "2026-12-30"
+    },
+    {
       "id": "parksangcheol-newyear-ansan-2027",
       "singer": "박상철",
       "title": "안산시립국악단 '2027 신년음악회' 출연",
@@ -453,13 +483,16 @@
           "won": 10000
         }
       ],
-      "note": "박상철이 국악관현악 반주로 '빵빵', '시작이 반', '항구의 남자' 등을 불러요. 공연 시간 90분. 예매 방법은 기사에 나오지 않았어요. 문의는 안산시 문화예술과예요.",
+      "ticket": "예스24",
+      "ticketUrl": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61685",
+      "note": "박상철이 국악관현악 반주로 '빵빵', '시작이 반', '항구의 남자' 등을 불러요. 7세 이상 관람, 공연 시간 90분.",
       "searchName": "안산시립국악단",
       "sources": [
         "https://www.gukjenews.com/news/articleView.html?idxno=3794249",
-        "https://www.ggpyeonghwa.com/644048"
+        "https://www.ggpyeonghwa.com/644048",
+        "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61685"
       ],
-      "checked": "2026-12-29"
+      "checked": "2026-12-30"
     },
     {
       "id": "kimyongbin-donghaeng-seongnam",
@@ -769,12 +802,13 @@
         ]
       },
       "searchName": "하루 트롯플래닛",
+      "ticketUrl": "https://m.ticketlink.co.kr/product/67852",
       "sources": [
         "https://www.ticketlink.co.kr/help/notice/66870",
         "https://www.thepublic.kr/news/articleView.html?idxno=333229",
         "https://www.thepublic.kr/news/articleView.html?idxno=333044"
       ],
-      "checked": "2026-12-26"
+      "checked": "2026-12-30"
     },
     {
       "id": "mumyeong-encore-gwangju",
@@ -1431,7 +1465,7 @@
         }
       ],
       "ticket": "예스24",
-      "note": "진성의 토크콘서트에 오유진이 특별출연해요. 문의 1644-3031",
+      "note": "진성의 토크콘서트에 오유진이 특별출연해요. NOL티켓에서도 예매할 수 있어요. 7세 이상 관람, 공연 시간 120분. 문의 1644-3031",
       "sale": {
         "opens": [
           {
@@ -1443,9 +1477,10 @@
       "searchName": "진성쑈",
       "sources": [
         "https://m.ticket.yes24.com/Notice/19022",
-        "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61697"
+        "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61697",
+        "https://nol.yanolja.com/ticket/products/26017948"
       ],
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "ticketUrl": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61697",
       "prices": [
         {
@@ -1739,6 +1774,37 @@
       "ticketUrl": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61579"
     },
     {
+      "id": "kangjin-kangjinshow-ansan-2027",
+      "singer": "강진 (특별출연 양지은)",
+      "members": [
+        "강진",
+        "양지은"
+      ],
+      "title": "강진 단독 토크콘서트 '강진쑈' 안산",
+      "kind": "합동 콘서트",
+      "venue": "안산문화예술의전당 해돋이극장",
+      "shows": [
+        {
+          "date": "2027-02-27"
+        }
+      ],
+      "ticket": "예스24",
+      "note": "강진의 토크콘서트에 양지은이 특별출연해요. 공연 시각과 가격은 예매가 열리면 예스24에서 확인해 주세요. 문의 1644-3031",
+      "sale": {
+        "opens": [
+          {
+            "label": "일반 예매",
+            "at": "2027-01-06T13:00"
+          }
+        ]
+      },
+      "searchName": "강진쑈",
+      "sources": [
+        "https://m.ticket.yes24.com/Notice/19053"
+      ],
+      "checked": "2026-12-30"
+    },
+    {
       "id": "parkseojin-god-busan",
       "singer": "박서진",
       "title": "전국투어 'MY NAME IS SEOJIN : 갓' 부산",
@@ -1809,16 +1875,17 @@
           "time": "22:00"
         }
       ],
-      "note": "매주 목요일 밤 10시. 12월 31일은 3회이고, TV조선 편성표에 결방 없이 올라와 있어요. 새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "note": "매주 목요일 밤 10시. 12월 31일은 3회이고, 예심 마지막 무대와 예심 진·선·미가 공개돼요. 새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
         "https://www.koreaiin.com/news/1005726",
         "https://www.ksen.co.kr/news/article.html?no=222771",
         "https://trotbonbang.com/programs/",
         "https://news.nate.com/view/20261224n00432",
         "https://broadcast.tvchosun.com/onair/schedule/today.cstv?ch=tvchosun&date=20261231",
-        "https://getcash.kr/mister-trot4-episode-3-broadcast-time/"
+        "https://getcash.kr/mister-trot4-episode-3-broadcast-time/",
+        "https://www.bntnews.co.kr/article/view/bnt202612300117"
       ],
-      "checked": "2026-12-29"
+      "checked": "2026-12-30"
     },
     {
       "id": "prog-tvchosun-burningfriday",
@@ -1912,13 +1979,15 @@
           "time": "12:10"
         }
       ],
-      "note": "매주 일요일 낮 12시 10분. 새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "note": "매주 일요일 낮 12시 10분. 1월 3일은 경북 포항시 편, 1월 10일은 강원 화천군 편이에요. 새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
+        "https://news.jkn.co.kr/post/1200116",
+        "https://www.gukjenews.com/news/articleView.html?idxno=3734230",
         "https://enter.etoday.co.kr/news/view/290372",
         "https://www.newsinstar.com/news/article.html?no=84464",
         "https://ko.wikipedia.org/wiki/%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91"
       ],
-      "checked": "2026-12-29"
+      "checked": "2026-12-30"
     },
     {
       "id": "prog-mbn-legendman",
@@ -1929,15 +1998,11 @@
       "venue": "MBN 전설의 사내",
       "shows": [
         {
-          "date": "2026-12-29",
-          "time": "21:40"
-        },
-        {
           "date": "2027-01-05",
           "time": "21:40"
         }
       ],
-      "note": "매주 화요일 밤 9시 40분. 12월 29일은 무명전설 TOP7의 송년 무대예요. 진행은 장민호·양세형이에요. 연말·새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
+      "note": "매주 화요일 밤 9시 40분. 진행은 장민호·양세형이에요. 새해에는 편성이 바뀔 수 있어요. 방송 날 TV 편성표를 한 번 더 확인해 주세요.",
       "sources": [
         "https://www.newscj.com/news/articleView.html?idxno=3447015",
         "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%84%A4%EC%9D%98_%EC%82%AC%EB%82%B4",
